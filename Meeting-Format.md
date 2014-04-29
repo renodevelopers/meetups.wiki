@@ -1,18 +1,28 @@
-# Introduction(s)
-News, happenings
+## Introduction
+* News
+* Happenings
+* Hiring
+* Selling
+* Lightning talk signup
+* Code review signup
 
-# Main Talks
-Maximum 2 talks
-20 minutes each
-Front end / Back end
+## Main Talks
+* Maximum 2 talks
+* 20 to 30 minutes each
 
-# Pattern compare/contrast
+_Indicate front-end and/or back-end
 
-# Lightning talks (?)
-5 minutes each
+## Design Pattern Feature
+* One pattern per night
+* Examples in several languages
 
-# Code Review
+## Lightning Talks (if any)
+* 5 minutes each
 
-# Hiring / Selling
+## Code Review
+* Max number of reviews
+* 15-20 minutes 
 
-# Language specific groups
+### Meeting end
+
+## Language specific breakout groups
