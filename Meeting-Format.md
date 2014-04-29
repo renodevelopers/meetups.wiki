@@ -10,7 +10,7 @@
 * Maximum 2 talks
 * 20 to 30 minutes each
 
-_Indicate front-end and/or back-end
+_Indicate front-end and/or back-end_
 
 ## Design Pattern Feature
 * One pattern per night
