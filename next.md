@@ -15,8 +15,8 @@ _2014-10-27_
   - Announce interest in break-out groups after the meeting
   - Around the room, short intros
 * News
-  - [Hack4Reno](http://hack4reno.challengepost.com/)
-    - Hack4Reno completed this weekend with great projects and prizes.
+  - Meetup.com finally functioning :)
+  - Links all around the place from meetup to wiki to issues to beyond ....
 * Hiring
   - Open floor (3-5 minutes)
 * Looking
@@ -24,9 +24,15 @@ _2014-10-27_
 
 ## Main Talks [ 18:30 - 19:30 ]
 
+### Startup Weekend Reno
+
+* [Colin Loretz](https://github.com/colinloretz)
+
+[Startup Weekend Reno, NV](http://www.up.co/communities/usa/reno/startup-weekend/4080) is around the corner. Friday, November 21 - 23, 2014. Colin will tell us all about it.
+
 ### Hack4Reno Roundup
 
-* [TBD]
+* [Don Morrison](https://github.com/elskwid)
 
 Hack4Reno happened this past weekend and it was a rousing success. Here's some hard numbers and a call to action.
 
