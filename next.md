@@ -1,4 +1,5 @@
-# Next Meeting: October! (2014-10-27)
+# Next Meeting: October! 
+_2014-10-27_
 
 [All Issues for this meeting](https://github.com/renodevelopers/meetups/milestones/2014-10 MTG)
 
