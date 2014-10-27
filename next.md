@@ -24,11 +24,27 @@ _2014-10-27_
 
 ## Main Talks [ 18:30 - 19:30 ]
 
-### Yeoman
+### Hack4Reno Roundup
+
+* [TBD]
+
+Hack4Reno happened this past weekend and it was a rousing success. Here's some hard numbers and a call to action.
+
+### Three.js
+
+* [Christoper Baker](https://github.com/HMUDesign)
+
+### A New Pattern Appears
+
+* All of us!
+
+It's time to pick a new design pattern so we can keep ourselves warm with the discussion during the cold months. We had a suggestion for the Factory pattern. Let's chat about it and plan for November.
 
 #### Signup and discussion for next pattern
 
 ## Lightning Talks (if any)
+
+* Karma / Jasmine- [@Seberius](https://github.com/Seberius)
 
 ### Meeting end
 
