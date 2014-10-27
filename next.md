@@ -33,6 +33,7 @@ Hack4Reno happened this past weekend and it was a rousing success. Here's some h
 ### Three.js
 
 * [Christoper Baker](https://github.com/HMUDesign)
+* [Github Repo](https://github.com/HMUDesign/threejs-talk)
 
 ### A New Pattern Appears
 
