@@ -4,9 +4,6 @@
 
 ## Signups & Getting Settled [ 18:00 - 18:15 ]
 
-* Lightning talks
-  ** SIGN UP **
-
 ## Meeting Start [ 18:15 - 18:30 ]
 [Don Morrison](https://github.com/elskwid)
 
@@ -27,10 +24,6 @@
 
 ### Factory Pattern in various languages
 
-
-#### Signup and discussion for next pattern
-
-## Lightning Talks (if any)
 
 ### Meeting end
 
