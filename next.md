@@ -1,6 +1,6 @@
-# Next Meeting: November! _2014-11-24_
+# Next Meeting: November! _2014-12-22_
 
-[All Issues for this meeting](https://github.com/renodevelopers/meetups/milestones/2014-11 MTG)
+[All Issues for this meeting](https://github.com/renodevelopers/meetups/milestones/2014-12 MTG)
 
 ## Signups & Getting Settled [ 18:00 - 18:15 ]
 
@@ -8,9 +8,9 @@
 [Don Morrison](https://github.com/elskwid)
 
 * Introductions
-  - Announce interest in break-out groups after the meeting
   - Around the room, short intros
 * News
+  - Announcing meetings one month in advance for 2015!
 * Hiring
   - Open floor (3-5 minutes)
 * Looking
@@ -18,13 +18,11 @@
 
 ## Main Talks [ 18:30 - 19:30 ]
 
+### Happy Holidays - No Talks!
 
-### Functional Programming
+Our meeting in December is going to be a mellow, get to know each other and talk about what we have planned for 2015. 
 
-
-### Factory Pattern in various languages
-
+Come join us and bring a holiday beverage!
 
 ### Meeting end
 
-## Meeting notes
