@@ -1,6 +1,7 @@
 # Past Meetings
 
 ## 2014
+- [[November 24|Meeting:-2014-11-24]] Functional Programming
 - [[October 27|Meeting:-2014-10-27]] Three.js, Startup Weekend, and Hack4Reno
 - [[September 22|Meeting:-2014-09-22]] Yeoman
 - [[August 25|Meeting:-2014-08-25]] Adapter Patter and Google Closure 
