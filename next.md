@@ -1,4 +1,4 @@
-# Next Meeting: November! _2014-12-22_
+# Next Meeting: December! _2014-12-22_
 
 [All Issues for this meeting](https://github.com/renodevelopers/meetups/milestones/2014-12 MTG)
 
