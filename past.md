@@ -1,6 +1,7 @@
 # Past Meetings
 
 ## 2014
+- [[Dec 22|Meeting:-2014-12-22]] Holidays are Here Again
 - [[Nov 24|Meeting:-2014-11-24]] Functional Programming
 - [[Oct 27|Meeting:-2014-10-27]] Three.js, Startup Weekend, and Hack4Reno
 - [[Sep 22|Meeting:-2014-09-22]] Yeoman
