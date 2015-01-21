@@ -1,6 +1,6 @@
-# Next Next Meeting: _January 2015-01-26_
+# Next Next Meeting: _February 2015-02-23_
 
-[All Issues for this meeting](https://github.com/renodevelopers/meetups/milestones/2015-01 MTG)
+[All Issues for this meeting](https://github.com/renodevelopers/meetups/milestones/2015-02 MTG)
 
 ## Signups & Getting Settled [ 18:00 - 18:15 ]
 
