@@ -1,6 +1,6 @@
-# Next Next Meeting: _February 2015-02-23_
+# Next Next Meeting: _March 2015-03-23_
 
-[All Issues for this meeting](https://github.com/renodevelopers/meetups/milestones/2015-02 MTG)
+[All Issues for this meeting](https://github.com/renodevelopers/meetups/milestones/2015-03 MTG)
 
 ## Signups & Getting Settled [ 18:00 - 18:15 ]
 
@@ -8,7 +8,7 @@
 [Don Morrison](https://github.com/elskwid)
 
 * Introductions
-  - Around the room, short intros
+  - New people introduce yourself!
 * News
   - 
 * Hiring
