@@ -1,7 +1,7 @@
 # Past Meetings
 
 ## 2015
-- [[Jan 26|Meeting:-2014-11-26]] Dealing with Conflict
+- [[Jan 26|Meeting:-2015-01-26]] Dealing with Conflict
 
 ## 2014
 - [[Dec 22|Meeting:-2014-12-22]] Holidays are Here Again
