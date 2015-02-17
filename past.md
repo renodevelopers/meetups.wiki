@@ -1,6 +1,7 @@
 # Past Meetings
 
 ## 2015
+- [[Jan 26|Meeting:-2014-11-26]] Dealing with Conflict
 
 ## 2014
 - [[Dec 22|Meeting:-2014-12-22]] Holidays are Here Again
@@ -12,5 +13,4 @@
 - [[Jun 23|Meeting:-2014-06-23]] Pattern discussion, static analysis, React and Ghost
 - [[May 19|Meeting:-2014-05-19]] NoSQL, Postgres and Chef
 - [[Apr 28|Meeting:-2014-04-28]] The one that made things slightly more formal
-
 
