@@ -1,4 +1,4 @@
-# Next Meeting: _January 2015-02-23_
+# Next Meeting: _February 2015-02-23_
 
 ## Community of Practice
 
