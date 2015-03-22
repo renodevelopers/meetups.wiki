@@ -1,6 +1,7 @@
 # Past Meetings
 
 ## 2015
+- [[Feb 23|Meeting:-2015-02-23]] Community of Practice
 - [[Jan 26|Meeting:-2015-01-26]] Dealing with Conflict
 
 ## 2014
@@ -13,4 +14,3 @@
 - [[Jun 23|Meeting:-2014-06-23]] Pattern discussion, static analysis, React and Ghost
 - [[May 19|Meeting:-2014-05-19]] NoSQL, Postgres and Chef
 - [[Apr 28|Meeting:-2014-04-28]] The one that made things slightly more formal
-
