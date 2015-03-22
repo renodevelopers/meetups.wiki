@@ -1,4 +1,4 @@
-# Next Meeting: _February 2015-03-23_
+# Next Meeting: _March 2015-03-23_
 
 ## Using Docker for Development
 
