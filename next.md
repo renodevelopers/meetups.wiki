@@ -21,7 +21,10 @@
 
 ### Using Docker for Development
 
+**[Presentation Slides with speaker notes](http://www.slideshare.net/sethvoltz/docker-in-development)**
+
 Seth Voltz will share his experiences with the recent adoption of Docker for his development environment. If you've ever wondered about a better way to set up the dependencies for projects this talk may be for you!
+
 
 ### Discussion of other alternatives for dev environments [until we leave]
 
