@@ -1,7 +1,7 @@
 # Past Meetings
 
 ## 2015
-- [May 25] Cancelled for Memorial Day
+- May 25 Cancelled for Memorial Day
 - [[Apr 27|Meeting:-2015-04-27]] ECMAScript 6
 - [[Mar 23|Meeting:-2015-03-23]] Using Docker for Development
 - [[Feb 23|Meeting:-2015-02-23]] Community of Practice
