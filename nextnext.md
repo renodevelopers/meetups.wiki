@@ -1,6 +1,6 @@
-# Next Next Meeting: _May 2015-05-27_
+# Next Next Meeting: _July 2015-07-27_
 
-[All Issues for this meeting](https://github.com/renodevelopers/meetups/milestones/2015-05 MTG)
+[All Issues for this meeting](https://github.com/renodevelopers/meetups/milestones/2015-07 MTG)
 
 ## Signups & Getting Settled [ 18:00 - 18:15 ]
 
@@ -18,5 +18,10 @@
 
 ## Main Talks [ 18:30 - 19:30 ]
 
+### Controlling Robots with Javascript, Ruby, and Go
+
+* [@colinloretz](https://github.com/colinloretz)
+
+An overview of Cylon, Artoo and Gobot to control robots.
 
 ***
