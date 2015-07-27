@@ -1,4 +1,4 @@
-# Next Meeting: _June 2015-07-27_
+# Next Meeting: _July 2015-07-27_
 
 [All Issues for this meeting](https://github.com/renodevelopers/meetups/milestones/2015-07 MTG)
 
