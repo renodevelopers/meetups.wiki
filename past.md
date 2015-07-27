@@ -1,6 +1,7 @@
 # Past Meetings
 
 ## 2015
+- [[Jun 22|Meeting:-2015-06-22]] Rapid Web App Programming with Python and Django
 - May 25 Cancelled for Memorial Day
 - [[Apr 27|Meeting:-2015-04-27]] ECMAScript 6
 - [[Mar 23|Meeting:-2015-03-23]] Using Docker for Development
