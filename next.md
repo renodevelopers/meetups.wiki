@@ -1,6 +1,6 @@
-# Next Meeting: _June 2015-06-22_
+# Next Meeting: _June 2015-07-27_
 
-[All Issues for this meeting](https://github.com/renodevelopers/meetups/milestones/2015-06 MTG)
+[All Issues for this meeting](https://github.com/renodevelopers/meetups/milestones/2015-07 MTG)
 
 ## Signups & Getting Settled [ 18:00 - 18:15 ]
 
@@ -18,11 +18,10 @@
 
 ## Main Talks [ 18:30 - 19:30 ]
 
-### Rapid Web App Programming with Python and Django
+### Controlling Robots with Javascript, Ruby, and Go
 
-* [@halfnibble](https://github.com/halfnibble)
+* [@colinloretz](https://github.com/colinloretz)
 
-An uber brief introduction to the Python programming language, followed by a tutorial on creating database-driven web apps with Django‎.
-
+An overview of Cylon, Artoo and Gobot to control robots.
 
 ***
