@@ -1,6 +1,6 @@
-# Next Next Meeting: _August 2015-09-28_
+# Next Next Meeting: _October 2015-10-26_
 
-[All Issues for this meeting](https://github.com/renodevelopers/meetups/milestones/2015-09 MTG)
+[All Issues for this meeting](https://github.com/renodevelopers/meetups/milestones/2015-10 MTG)
 
 ## Signups & Getting Settled [ 18:00 - 18:15 ]
 
