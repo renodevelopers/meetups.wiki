@@ -1,6 +1,8 @@
 # Past Meetings
 
 ## 2015
+- [[Aug 24|Meeting:-2015-08-24]] Web Application Security
+- [[Jul 27|Meeting:-2015-07-27]] Controlling Robots with Javascript, Ruby, and Go
 - [[Jun 22|Meeting:-2015-06-22]] Rapid Web App Programming with Python and Django
 - May 25 Cancelled for Memorial Day
 - [[Apr 27|Meeting:-2015-04-27]] ECMAScript 6
