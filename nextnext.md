@@ -1,22 +1,3 @@
-# Next Next Meeting: _October 2015-10-26_
+Find out what's happening next at /dev/reno on our [meetup.com page](http://www.meetup.com/dev-reno/).
 
-[All Issues for this meeting](https://github.com/renodevelopers/meetups/milestones/2015-10 MTG)
-
-## Signups & Getting Settled [ 18:00 - 18:15 ]
-
-## Meeting Start [ 18:15 - 18:30 ]
-[Don Morrison](https://github.com/elskwid)
-
-* Introductions
-  - New people introduce yourself!
-* News
-  - 
-* Hiring
-  - Open floor (3-5 minutes)
-* Looking
-  - Open floor (3-5 minutes)
-
-## Main Talks [ 18:30 - 19:30 ]
-
-
-***
+Hope to see you there!
