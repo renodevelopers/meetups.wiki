@@ -2,9 +2,7 @@
 
 [Wiki Home](home)
 
-[Next Meetup](next)
-
-[NextNext Meetup](nextnext)
+[Monthly Agenda](monthly-agenda)
 
 [Past Meetups](past)
 
