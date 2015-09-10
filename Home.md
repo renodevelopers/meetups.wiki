@@ -15,7 +15,7 @@ Come spend an hour or two with us every month. We would love to meet you!
 
 ### About this wiki
 
-We use this wiki for meeting agendas. The [next](next) meeting is always [here](next) and we keep an index of the [past](past) meetings [here](past).
+We use this wiki for the standing meeting agenda and an index of the past meetings [here](past). We use [meetup.com](http://www.meetup.com/dev-reno/) to announce the different events we host each month - hop over there and see what's happening next.
 
 ### Contributing
 
